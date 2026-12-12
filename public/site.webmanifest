@@ -1,0 +1,15 @@
+{
+  "name": "IPTV 1 Tela",
+  "short_name": "IPTV 1 Tela",
+  "description": "IPTV 1 Tela — Conexão individual dedicada em 4K com 35.000+ canais, filmes, séries e esportes a partir de R$35",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5F0",
+  "theme_color": "#C25934",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/favicon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

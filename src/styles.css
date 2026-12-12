@@ -1,0 +1,141 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+  --color-surface-stone: var(--surface-stone);
+  --color-forest: var(--forest);
+  --color-linen: var(--linen);
+
+  --shadow-editorial: 0 12px 32px -12px rgba(27, 38, 32, 0.08), 0 2px 6px -1px rgba(27, 38, 32, 0.04);
+  --shadow-editorial-lg: 0 24px 48px -16px rgba(27, 38, 32, 0.12), 0 4px 12px -2px rgba(27, 38, 32, 0.05);
+  --shadow-terracotta: 0 14px 28px -10px rgba(194, 89, 52, 0.35);
+}
+
+/* Warm Sand & Sage Minimalist Light Editorial — IPTV 1 Tela */
+:root {
+  color-scheme: light;
+  --radius: 0.875rem;
+
+  --background: #F8F5F0;
+  --foreground: #1B2620;
+
+  --surface-stone: #EFECE6;
+  --forest: #1B2620;
+  --linen: #F8F5F0;
+
+  --card: #FFFFFF;
+  --card-foreground: #1B2620;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #1B2620;
+
+  /* Primary: Terracotta Editorial */
+  --primary: #C25934;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary: Warm Stone */
+  --secondary: #EFECE6;
+  --secondary-foreground: #1B2620;
+
+  --muted: #EFECE6;
+  --muted-foreground: #5A655E;
+
+  /* Accent: Deep Sage */
+  --accent: #3D6B59;
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #C83E3B;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #E7E0D6;
+  --input: #DDD4C7;
+  --ring: #C25934;
+
+  --whatsapp: #16A34A;
+  --whatsapp-foreground: #FFFFFF;
+  --gold: #D98A1A;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F5F0;
+    color: #1B2620;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    color: var(--color-foreground);
+  }
+  ::selection {
+    background: #C25934;
+    color: #FFFFFF;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 80rem;
+}
+
+@utility editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E0D6;
+  box-shadow: var(--shadow-editorial);
+}
+
+@utility editorial-stone-band {
+  background-color: #EFECE6;
+  border-top: 1px solid #E7E0D6;
+  border-bottom: 1px solid #E7E0D6;
+}
+
+@utility accent-text {
+  color: #C25934;
+}

@@ -1,0 +1,48 @@
+# IPTV 1 Tela — Contexto Completo para Motores de Busca e LLMs
+
+## Visão Geral da Marca
+IPTV 1 Tela (https://iptv1tela.site) é uma assinatura de streaming voltada para quem deseja 1 conexão individual dedicada, pagando apenas pelo que realmente utiliza. Com avaliação média de 4,9/5 entre mais de 7.900 assinantes individuais ativos no Brasil, o serviço prioriza estabilidade em 4K com servidores H265 e atendimento humano pelo WhatsApp (+55 62 98265-8713).
+
+## Proposta de Valor Semântica
+Palavras-chave centrais: iptv 1 tela, iptv uma tela, iptv individual 4k, plano iptv 1 conexao, iptv barato 1 tela, lista iptv 1 acesso dedicado, iptv para uma tv, iptv sem travar individual.
+
+Por não dividir banda com múltiplas telas simultâneas na mesma conta, o usuário obtém reprodução fluida em Smart TVs, TV Boxes, Fire TV Stick, celulares Android/iOS, computadores e aparelhos MAG.
+
+## Tabela de Planos e Preços
+1. Plano Mensal — R$35 (1 mês de acesso individual, entrada ideal sem fidelidade)
+2. Plano Trimestral — R$90 (3 meses de acesso individual, equivale a R$30,00/mês)
+3. Plano Semestral — R$170 (6 meses de acesso individual, equivale a R$28,33/mês)
+4. Plano Anual — R$280 (12 meses de acesso individual, equivale a R$23,33/mês — plano mais econômico)
+
+Link direto de assinatura oficial: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptv1tela
+WhatsApp oficial para teste grátis e suporte: https://api.whatsapp.com/send?phone=5562982658713&text=Ol%C3%A1%2C%20gostaria%20de%20falar%20sobre%20IPTV%201%20Tela
+
+## Conteúdo e Especificações Técnicas
+- 35.000+ canais ao vivo nacionais e internacionais
+- Filmes e Séries em catálogo VOD atualizado semanalmente (dublados e legendados)
+- Futebol ao vivo e canais esportivos (Brasileirão, Libertadores, Champions, UFC, NBA, F1, PPV)
+- Programação infantil (Desenhos e Kids)
+- Categoria Adulto (+18) opcional com proteção por senha
+- Resoluções: 4K Ultra HD, Full HD (1080p), HD (720p) e SD
+- Codec: H265 (HEVC) com CDN dedicada no Brasil
+- Protocolos suportados: M3U, MAG, HLS, MPEGTS e RTMP
+
+## Perguntas Frequentes Principais
+- Posso instalar em mais de um aparelho? Sim, você pode configurar na Smart TV e no celular e alternar livremente, mantendo apenas 1 reprodução ativa por vez.
+- Qual a velocidade mínima de internet? 15 Mbps para Full HD e 25 a 30 Mbps para 4K em H265 (preferencialmente via cabo Ethernet ou Wi-Fi 5 GHz).
+- Existe teste grátis? Sim, liberado em minutos pelo WhatsApp sem cartão de crédito.
+- A renovação é automática? Não, a renovação é 100% manual e sob decisão do assinante.
+
+## Artigos Publicados no Blog (2026)
+1. https://iptv1tela.site/blog/iptv-1-tela-como-funciona-acesso-individual — Explica o funcionamento do acesso individual, economia real e ausência de divisão de banda.
+2. https://iptv1tela.site/blog/posso-usar-iptv-1-tela-em-varios-aparelhos-alternados — Detalha como usar a mesma conta na TV da sala e no celular em horários alternados.
+3. https://iptv1tela.site/blog/iptv-1-tela-ou-2-telas-qual-escolher — Comparativo objetivo para escolher entre 1 ou 2 telas conforme a rotina da casa.
+4. https://iptv1tela.site/blog/internet-minima-iptv-uma-tela-4k-sem-travar — Guia técnico de Mbps, H265, Wi-Fi 5 GHz, cabo de rede e DNS.
+5. https://iptv1tela.site/blog/como-ativar-iptv-1-tela-em-5-minutos — Passo a passo rápido para pedir teste grátis e ativar em qualquer dispositivo.
+
+## Políticas e Suporte
+- Política de Privacidade (LGPD): https://iptv1tela.site/politica-de-privacidade
+- Termos de Uso: https://iptv1tela.site/termos-de-uso
+- Contato: https://iptv1tela.site/contato
+- Sitemap XML: https://iptv1tela.site/sitemap.xml
+- Feed RSS: https://iptv1tela.site/rss.xml
