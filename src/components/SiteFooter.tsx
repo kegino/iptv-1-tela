@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-xl ring-1 ring-[#E7E0D6]"
+              className="size-9 rounded-xl transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               IPTV <span className="text-[#C25934]">1 Tela</span>

@@ -49,7 +49,7 @@ export function SiteHeader() {
             width={38}
             height={38}
             decoding="async"
-            className="size-9.5 rounded-xl ring-1 ring-[#E7E0D6]"
+            className="size-9.5 rounded-xl transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">
             IPTV <span className="text-[#C25934]">1 Tela</span>
